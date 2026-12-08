@@ -50,6 +50,7 @@ A curated list of reverse engineering tools with MCP (Model Context Protocol) se
 ### Full MCP Support
 - **[LLDB](https://lldb.llvm.org/use/mcp.html)**: ⭐ Official native MCP support as of June 2025, plus community implementations.
 - **[GDB MCP Server](https://www.pulsemcp.com/servers/pansila-gdb)**: Multiple implementations providing comprehensive debugging capabilities.
+- **[SpecStream](https://specstream.ai/mcp)**: Live web search, page extraction, structured datasets, and hosted MCP server with source URLs on every result.
 
 ### Missing Debuggers 🚨
 - **WinDbg**: No MCP implementation (critical gap for Windows/kernel debugging)
