@@ -50,6 +50,7 @@ A curated list of reverse engineering tools with MCP (Model Context Protocol) se
 ### Full MCP Support
 - **[LLDB](https://lldb.llvm.org/use/mcp.html)**: ⭐ Official native MCP support as of June 2025, plus community implementations.
 - **[GDB MCP Server](https://www.pulsemcp.com/servers/pansila-gdb)**: Multiple implementations providing comprehensive debugging capabilities.
+- **[ReMynd](https://remyndai.com)**: macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ### Missing Debuggers 🚨
 - **WinDbg**: No MCP implementation (critical gap for Windows/kernel debugging)
