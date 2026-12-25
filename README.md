@@ -61,6 +61,7 @@ A curated list of reverse engineering tools with MCP (Model Context Protocol) se
 
 ### Available
 - **[YaraFlux](https://github.com/ThreatFlux/YaraFlux)**: YARA-based MCP server for malware detection and signature matching.
+- **[bitmath-mcp](https://github.com/ji1337/bitmath-mcp)**: Check byte order, signed integers, PE address conversions and struct offsets against data from a disassembler. Active TypeScript server using local stdio with Codex, OpenCode and other stdio MCP clients.
 
 ### Missing Static Analysis Tools 🚨
 - **BinDiff**: No MCP server for binary diffing
