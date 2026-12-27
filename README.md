@@ -44,6 +44,7 @@ A curated list of reverse engineering tools with MCP (Model Context Protocol) se
 - **[radare2-mcp](https://github.com/radareorg/radare2-mcp)**: Official Radare2 implementation with 26+ tools via STDIO transport.
 - **[x64dbgMCP](https://github.com/Wasdubya/x64dbgMCP)**: Exposes 40+ x64dbg SDK tools for Windows debugging.
 - **[CutterMCP](https://github.com/ap425q/CutterMCP)**: Rizin-based analysis with modern GUI integration.
+- **[IPtorch](https://iptorch.com/free-patent-search-connector)** - Free mechanical patent prior-art search MCP server covering US grants (1976+) and EP publications (1978+) with verbatim quoted passages and claim-chart links (`https://iptorch.com/mcp/open`, npm `iptorch-mcp`, PyPI `iptorch-mcp`).
 
 ## Debuggers
 
